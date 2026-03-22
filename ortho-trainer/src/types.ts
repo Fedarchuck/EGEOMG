@@ -1,4 +1,4 @@
-export type TabKey = "today" | "all" | "errors" | "import";
+export type TabKey = "today" | "all" | "errors" | "import" | "exam";
 
 export interface CardItem {
   id: string;

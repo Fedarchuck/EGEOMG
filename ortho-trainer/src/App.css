@@ -22,7 +22,7 @@
 
 .tabs {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 8px;
   margin-bottom: 12px;
 }
@@ -245,6 +245,112 @@
   color: var(--muted);
 }
 
+.exam-subtabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.exam-task-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.exam-demo-badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 3px 8px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  vertical-align: middle;
+}
+
+.exam-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.exam-row {
+  width: 100%;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  border-radius: 12px;
+  text-align: left;
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  gap: 10px;
+  padding: 12px;
+  cursor: pointer;
+  color: var(--text);
+  font-size: 16px;
+}
+
+.exam-row.selected {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.exam-row.exam-row-correct {
+  border-color: var(--success);
+  background: color-mix(in srgb, var(--success) 14%, var(--panel));
+}
+
+.exam-row.exam-row-mistake {
+  border-color: var(--danger);
+  background: color-mix(in srgb, var(--danger) 16%, var(--panel));
+}
+
+.exam-row.exam-row-missed {
+  border-color: #d0a929;
+  background: color-mix(in srgb, #d0a929 18%, var(--panel));
+}
+
+.exam-row.exam-row-neutral {
+  opacity: 0.92;
+}
+
+.exam-row-index {
+  font-weight: 700;
+  color: var(--text-strong);
+}
+
+.exam-row-words {
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.exam-result-block {
+  margin-top: 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg-soft);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.exam-generator-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.exam-generator-grid label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--muted);
+}
+
 @media (max-width: 740px) {
   .app-header {
     flex-direction: column;
@@ -261,5 +367,13 @@
 
   .stats-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .exam-subtabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .exam-generator-grid {
+    grid-template-columns: 1fr;
   }
 }

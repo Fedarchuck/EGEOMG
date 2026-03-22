@@ -10,6 +10,7 @@ const items: Array<{ key: TabKey; title: string }> = [
   { key: "all", title: "Все слова" },
   { key: "errors", title: "Ошибки" },
   { key: "import", title: "Импорт" },
+  { key: "exam", title: "Задания ЕГЭ" },
 ];
 
 export const Tabs = ({ activeTab, onChange }: TabsProps) => (

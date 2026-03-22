@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import "./App.css";
 import { AllWordsView } from "./components/AllWordsView";
 import { ErrorsView } from "./components/ErrorsView";
+import { ExamSection } from "./components/ExamSection";
 import { ImportView, mergeImportedCards } from "./components/ImportView";
 import { Tabs } from "./components/Tabs";
 import { TodayView } from "./components/TodayView";
@@ -657,6 +658,7 @@ function App() {
           onCancelPending={() => setPendingImport(null)}
         />
       )}
+      {activeTab === "exam" && <ExamSection />}
     </div>
   );
 }
